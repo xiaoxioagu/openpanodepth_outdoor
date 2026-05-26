@@ -1,0 +1,60 @@
+data_cfg:
+  input_dir: D:\dataset\Depth360\
+  train_file: D:\python_project\OpenPanoDepth\datasets\depth360\deep360_train.txt
+  test_file: D:\python_project\OpenPanoDepth\datasets\depth360\deep360_test.txt
+  name: depth360
+  train_batch_size: 1
+  test_batch_size: 1
+  shuffle: True
+  num_workers: 8
+  type: high
+
+model_cfg:
+  model: Bifusev3
+  load_checkpoint: D:\python_project\OpenPanoDepth\result\outdoor\\Bifusev3_withoutsky\\checkpoints\checkpoint_best.pth
+#  load_checkpoint: None
+
+  base_config:
+     save_path: D:\\python_project\\OpenPanoDepth\\result\\outdoor\\Bifusev3_withoutsky
+     dnet_args:
+       layers: 34
+       nbins: 100
+       min_val: 0.1
+       max_val: 10
+       nrows: 4
+       npatches_dict: { 3: 10, 4: 18, 5: 26, 6: 46 }
+       patch_size: 256
+       fov: 80
+
+
+
+worker_cfg:
+  epochs: 20
+  visualize_interval: 20
+  save_checkpoint: D:\\python_project\\OpenPanoDepth\\result\\outdoor\\Bifusev3_withoutsky\\checkpoints
+  save_path: D:\\python_project\\OpenPanoDepth\\result\\outdoor\\Bifusev3_withoutsky
+
+  optimizer_cfg:
+    solver: AdamW
+    lr: 0.0002
+    betas: (0.9, 0.999)
+    weight_decay: 0.01
+
+  scheduler_cfg:
+    T_0: 5
+    T_mult: 2
+    eta_min: 1e-6
+    last_epoch: -1
+
+
+  evaluator_cfg:
+    metric:
+      - abs_
+      - abs_rel
+      - sq_rel
+      - rms
+      - rms_log
+      - log10
+      - a1
+      - a2
+      - a3

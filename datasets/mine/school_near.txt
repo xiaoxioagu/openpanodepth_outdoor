@@ -1,0 +1,37 @@
+\rgb\10_2.jpg \mask\10_2_mask.jpg
+\rgb\10_3.jpg \mask\10_3_mask.jpg
+\rgb\12_1.jpg \mask\12_1_mask.jpg
+\rgb\13_1.jpg \mask\13_1_mask.jpg
+\rgb\14_1.jpg \mask\14_1_mask.jpg
+\rgb\14_2.jpg \mask\14_2_mask.jpg
+\rgb\15_1.jpg \mask\15_1_mask.jpg
+\rgb\15_3.jpg \mask\15_3_mask.jpg
+\rgb\15_4.jpg \mask\15_4_mask.jpg
+\rgb\16_1.jpg \mask\16_1_mask.jpg
+\rgb\16_2.jpg \mask\16_2_mask.jpg
+\rgb\17_1.jpg \mask\17_1_mask.jpg
+\rgb\17_2.jpg \mask\17_2_mask.jpg
+\rgb\18_1.jpg \mask\18_1_mask.jpg
+\rgb\18_2.jpg \mask\18_2_mask.jpg
+\rgb\19_2.jpg \mask\19_2_mask.jpg
+\rgb\20_2.jpg \mask\20_2_mask.jpg
+\rgb\20_3.jpg \mask\20_3_mask.jpg
+\rgb\20_4.jpg \mask\20_4_mask.jpg
+\rgb\30_1.jpg \mask\30_1_mask.jpg
+\rgb\30_2.jpg \mask\30_2_mask.jpg
+\rgb\40_1.jpg \mask\40_1_mask.jpg
+\rgb\40_2.jpg \mask\40_2_mask.jpg
+\rgb\50_1.jpg \mask\50_1_mask.jpg
+\rgb\50_2.jpg \mask\50_2_mask.jpg
+\rgb\60_1.jpg \mask\60_1_mask.jpg
+\rgb\60_2.jpg \mask\60_2_mask.jpg
+\rgb\70_1.jpg \mask\70_1_mask.jpg
+\rgb\70_2.jpg \mask\70_2_mask.jpg
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            

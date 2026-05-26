@@ -1,0 +1,11 @@
+\rgb\001.jpg \mask\001coarse_skymask.jpg
+\rgb\002.jpg \mask\002coarse_skymask.jpg
+\rgb\003.jpg \mask\003coarse_skymask.jpg
+\rgb\004.jpg \mask\004coarse_skymask.jpg
+\rgb\005.jpg \mask\005coarse_skymask.jpg
+\rgb\006.jpg \mask\006coarse_skymask.jpg
+\rgb\007.jpg \mask\007coarse_skymask.jpg
+\rgb\008.jpg \mask\008coarse_skymask.jpg
+\rgb\009.jpg \mask\009coarse_skymask.jpg
+\rgb\010.jpg \mask\010coarse_skymask.jpg
+\rgb\011.jpg \mask\011coarse_skymask.jpg

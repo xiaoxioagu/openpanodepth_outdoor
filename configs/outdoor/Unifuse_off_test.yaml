@@ -1,0 +1,35 @@
+data_cfg:
+  input_dir: D:\dataset\Depth360\
+  test_file: D:\python_project\OpenPanoDepth\datasets\depth360\deep360_test.txt
+  name: depth360
+  test_batch_size: 1
+  shuffle: False
+  num_workers: 8
+  type: low
+
+model_cfg:
+  model: Unifuse
+  load_checkpoint: D:\python_project\OpenPanoDepth\\result\\outdoor\\Unifuse\\checkpoints\checkpoint_best.pth
+
+  base_config:
+    num_layers: 18
+    equi_h: 256
+    equi_w: 512
+    fusion_type: cee
+    imagenet_pretrained: False
+    se_in_fusion: False
+
+worker_cfg:
+  save_path: D:\\python_project\\OpenPanoDepth\\result\\outdoor\\Unifuse
+
+  evaluator_cfg:
+    metric:
+      - abs_
+      - abs_rel
+      - sq_rel
+      - rms
+      - rms_log
+      - log10
+      - a1
+      - a2
+      - a3

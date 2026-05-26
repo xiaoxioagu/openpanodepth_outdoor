@@ -1,0 +1,28 @@
+data_cfg:
+  input_dir: D:\dataset\my_test_pic\outdoor_true_newsite
+  test_file: D:\python_project\OpenPanoDepth\datasets\mine\school_newsite.txt
+  name: depth360
+  test_batch_size: 1
+  shuffle: False
+  num_workers: 2
+  type: high
+
+model_cfg:
+  model: Bifusev3
+  load_checkpoint: D:\python_project\OpenPanoDepth\\result\\outdoor\\Unifuse_withoutsky\\checkpoints\checkpoint_best.pth
+
+  base_config:
+      save_path: D:\\python_project\\OpenPanoDepth\\result\\my_test\\Bifusev3
+      dnet_args:
+        layers: 34
+        nbins: 100
+        min_val: 0.1
+        max_val: 10
+        nrows: 4
+        npatches_dict: { 3: 10, 4: 18, 5: 26, 6: 46 }
+        patch_size: 256
+        fov: 80
+
+
+worker_cfg:
+  save_path: D:\\python_project\\OpenPanoDepth\\result\\my_test\\Unifuse_withoutsky

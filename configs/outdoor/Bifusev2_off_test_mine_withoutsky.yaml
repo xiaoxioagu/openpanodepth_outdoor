@@ -1,0 +1,25 @@
+data_cfg:
+  input_dir: D:\dataset\my_test_pic\outdoor_true_newsite
+  test_file: D:\python_project\OpenPanoDepth\datasets\mine\school_newsite.txt
+  name: depth360
+  test_batch_size: 1
+  shuffle: False
+  num_workers: 2
+  type: high
+
+model_cfg:
+  model: Bifusev2_self
+  load_checkpoint: D:\python_project\OpenPanoDepth\result\outdoor\Bifusev2_withoutsky\checkpoints\checkpoint_best.pth
+
+  base_config:
+     save_path: D:\\python_project\\OpenPanoDepth\\result\\my_test\\Bifusev2_withoutsky
+     dnet_args:
+          layers: 34
+          CE_equi_h: [ 8, 16, 32, 64, 128, 256, 512 ]
+     pnet_args:
+          layers: 18
+          nb_tgts: 2
+
+
+worker_cfg:
+  save_path: D:\\python_project\\OpenPanoDepth\\result\\my_test\\Bifusev2_withoutsky
